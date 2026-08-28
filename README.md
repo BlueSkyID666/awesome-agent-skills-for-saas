@@ -50,7 +50,10 @@ _Have a great one? [Contribute it](CONTRIBUTING.md)._
 
 Skills for UI, brand, and visual assets.
 
-_Have a great one? [Contribute it](CONTRIBUTING.md)._
+- **[OrkasVideoStudio Video Router](https://skillcannon.ai/)** — Routes video work across planning,
+  composition, editing, generation, assembly, and validation stages.
+  `CC ❔ · CX ❔ · OC ❔` [Source](https://github.com/Orkas-AI/Orkas-VideoStudio/tree/main/packages/skills/video-router) ·
+  [Review](https://skillcannon.ai/)
 
 ## Marketing
 
